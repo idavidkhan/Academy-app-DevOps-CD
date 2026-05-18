@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: idavidkhan/backend_academy-app:v1
+          image: idavidkhan/backend_academy-app:3c48d1a263cd747b719b548264068b08a67ce16c
           ports:
             - containerPort: 5000
           env:
